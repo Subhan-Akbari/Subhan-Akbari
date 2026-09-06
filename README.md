@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 
+I'm Subhan Akbari 
 
-<!--
-**Subhan-Akbari/Subhan-Akbari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software & AI Engineer | Full-Stack Developer | CS Student
 
-Here are some ideas to get you started:
+I'm a Computer Science student at **Kardan University, Kabul**, passionate about building practical software and exploring **AI, Machine Learning, Web Development, and Data Science**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ **Currently working on:** Big CRM Project
+ **Currently exploring:** AI, Machine Learning, Cloud Computing & Software Engineering
+ **Goal:** Building intelligent, scalable, and useful software solutions
+
+##  Technologies
+
+**Languages:** Python • JavaScript • PHP • Java • C++
+**Web:** HTML • CSS • JavaScript • Node.js • Full-Stack Development
+**Databases:** MySQL • MongoDB • Oracle
+**Interests:** AI • Machine Learning • Data Science • Algorithms • Networking • Cloud Computing
+
+##  Connect
+
+📧 [subhan_akbari@outlook.com](mailto:subhan_akbari@outlook.com)
