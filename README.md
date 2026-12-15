@@ -1,4 +1,4 @@
-# Hi 
+# Hey
 I'm Subhan Akbari 
 
 ### Aspiring Software & AI Engineer | Full-Stack Developer | CS Student
