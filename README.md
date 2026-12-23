@@ -1,19 +1,32 @@
-# Hey
-I'm Subhan Akbari 
+# Akbari
 
-### Full-Stack Developer CS Student
+### Full-Stack Developer · AI Enthusiast · Creative Technologist
 
-I'm a Computer Science student at **Kardan University, Kabul**, passionate about building practical software and exploring **AI, Machine Learning, Web Development, and Data Science**.
+## ABOUT
+a full-stack developer interested in building modern applications and exploring how technology can solve real-world problems.
+enjoy working across different areas of development, from designing user interfaces and developing backend systems to exploring AI engineering and 3D technologies.
 
- **Currently exploring:** AI, Machine Learning, Cloud Computing & Software Engineering
- **Goal:** Building intelligent, scalable, and useful software solutions
+## AREAS OF INTEREST
+
+Software Engineering — Full-stack development and application architecture.
+
+Artificial Intelligence — AI engineering and intelligent systems.
+
+UI/UX Design — Modern interfaces and digital experiences.
+
+Creative Technology — 3D modeling, visualization, and Blender.
+
+Data Science — Data exploration and analytical systems.
 
 ##  Technologies
 
-**Languages:** Python • JavaScript • Java • C++
-**Web:** HTML • CSS • JavaScript • Node.js • Full-Stack Development
-**Databases:** MySQL • MongoDB • Oracle
-**Interests:** AI • Machine Learning • Data Science • Networking • Cloud Computing
+**Programming Languages:** JavaScript · TypeScript · Python · C++ · Java · SQL
+
+**FRONTEND DEVELOPMENT:** React · Next.js · Tailwind CSS
+
+**BACKEND DEVELOPMENT:** Node.js · Express.js
+
+**DATABASES:** PostgreSQL · MySQL · MongoDB
 
 ##  Connect
 
